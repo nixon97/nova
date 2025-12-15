@@ -375,7 +375,7 @@
             db = getFirestore(app); 
         } catch (e) { console.error(e); }
 
-        // --- DATA Y UTILS ---
+        // --- DATA Y UTILS (SIN CAMBIOS) ---
         const MODULE_1_STEPS = [
             { id: 101, title: "Bienvenida", type: "content", content: `<p class="font-bold text-xl mb-4">¡Hola, Aventureros! 👋✨</p><p class="mb-4">Bienvenidos a este viaje donde transformaremos los <strong>mitos y leyendas de Norte de Santander</strong> en un increíble libro-álbum digital. 📖</p><p class="mb-4">A lo largo del curso, combinarás narrativa y tecnología para dar vida a tu propia historia ✍️. Pasarás de escribir el guion y crear personajes con Inteligencia Artificial 🤖, hasta diseñar y publicar tu obra final para compartirla con el mundo. 🌍🚀</p><p class="mb-4 italic text-slate-500">Prepárate para convertirte en un guardián de nuestra memoria colectiva a través del arte digital. 🎨</p><p class="font-bold text-indigo-600">¡Comencemos! 🔥</p>` },
             { id: 102, title: "Concepto: Libro Álbum", type: "content", content: `<p class="mb-4">Para comenzar nuestra aventura, primero debemos conocer el artefacto que vamos a construir. ¡Bienvenidos a nuestro primer descubrimiento! 🧐✨</p><h3 class="text-lg font-bold text-slate-800 mb-2">¿Qué es un Libro-Álbum Digital? 📖💻</h3><p class="mb-4">Es una narración donde <strong>texto e imagen son inseparables</strong>: las palabras no bastan, necesitan de la ilustración digital para completar el sentido y despertar emociones. En este formato, cada pantalla funciona como una escena de película que el lector recorre a su ritmo. Tú serás quien decida qué mostrar y qué dejar a la imaginación.</p><p class="text-sm text-slate-500 mb-4">👇 A continuación, te dejo unos materiales adjuntos y enlaces con ejemplos para orientarte mejor. ¡No olvides revisarlos! 📎👀</p>`, resources: [{ type: 'link', title: 'Guía de Creación', url: 'https://libroalbum.github.io/crear-libro-album-digital/?activity=guia', icon: 'fa-book' }, { type: 'youtube', title: '¿Qué es un libro álbum?', url: 'https://www.youtube.com/embed/U9KoD0RPBnA' }] },
@@ -385,8 +385,13 @@
             { id: 106, title: "Actividad: Quiz Interactivo", type: "quiz", desc: "Pon a prueba lo aprendido.", content: "¿Estás listo para demostrar cuánto sabes sobre mitos y libros álbum?" }
         ];
 
+        /* =============================================================== */
+        /* [1] ÁREA DE DATOS - AQUÍ ESTÁN TUS CAMBIOS DEL MÓDULO 2 */
+        /* =============================================================== */
         const MODULE_2_STEPS = [
             { id: 201, title: "Bienvenida", type: "content", content: `<p class="font-bold text-xl mb-4">¡Hola, Exploradores! 👋✨</p><p class="mb-4">Nuestra aventura continúa. En esta nueva expedición, aprenderás a mirar con ojos de creador: descubrirás cómo las imágenes también tienen voz y pueden contar historias. 👁️🗨️</p><p class="mb-4">Aquí dominarás el lenguaje visual, experimentando con el color, la forma y la composición para dar vida a los personajes y escenarios de tus mitos y leyendas. Cada trazo y cada detalle te acercarán un paso más a construir tu propio libro-álbum digital. 📕✨</p><p class="font-bold text-pink-600">¡Prepárate para bocetar tu mundo! 🔥</p>` },
+            
+            /* LECCIÓN 205: STORYBOARD DESCRIPTIVO (CON RECURSOS Y LINKS) */
             { id: 205, title: "Concepto: Storyboard Descriptivo", type: "content", content: `<h3 class="text-lg font-bold text-slate-800 mb-2">El Mapa de la Historia 🗺️📝</h3><p class="mb-4">Antes de dibujar, necesitamos un plan. El storyboard descriptivo es la brújula de tu narración: una versión escrita de tu historia dividida escena por escena. A diferencia del gráfico, aquí usamos palabras para "ver" lo que ocurrirá.</p><p class="mb-2 font-bold">En cada paso definirás:</p><ul class="list-disc pl-5 mb-4 space-y-2"><li>👤 <strong>Personajes:</strong> ¿Quiénes están?</li><li>⚡ <strong>Acciones:</strong> ¿Qué está pasando?</li><li>🏞️ <strong>Escenario:</strong> ¿Dónde ocurre?</li><li>❤️ <strong>Emociones:</strong> ¿Qué debe sentir el lector?</li></ul><p class="mb-4">Es tu oportunidad para organizar el cuento paso a paso en tu mente antes de tomar el lápiz digital.</p>`, 
                 resources: [
                     { type: 'youtube', title: 'Guía de Storyboard', url: 'https://www.youtube.com/embed/Bpwt6Qw3ZHQ' },
@@ -394,26 +399,32 @@
                     { type: 'link', title: 'El STORYBOARD o Guión Gráfico', url: 'https://www.ugr.es/~ahorno/STA.pdf', icon: 'fa-link' }
                 ] 
             },
+            
+            /* LECCIÓN 206: EL CUENTO (CON RECURSOS Y LINKS) */
             { id: 206, title: "Concepto: El Cuento", type: "content", content: `<h3 class="text-lg font-bold text-slate-800 mb-2">La Hazaña Narrativa 📜✨</h3><p class="mb-4">Para ilustrar, primero necesitamos un alma. El cuento es esa narración breve pero poderosa que relata una historia completa. Su magia reside en mantener el interés con pocos personajes y una estructura sólida:</p><ol class="list-decimal pl-5 mb-4 space-y-2"><li><strong>Introducción:</strong> Presentamos a los héroes y el mundo. 🌍</li><li><strong>Nudo:</strong> ¡El conflicto! Algo cambia el rumbo y desafía a los personajes. ⚡</li><li><strong>Desenlace:</strong> Se resuelve el misterio y nos deja una enseñanza o reflexión final. 💡</li></ol><p class="mb-4 font-bold text-indigo-600">Tu misión es crear un relato que deje huella en pocas palabras.</p>`, 
                 resources: [
                     { type: 'youtube', title: 'Estructura Perfecta', url: 'https://www.youtube.com/embed/bktO0RxMeoI' },
                     { type: 'link', title: '¿Cómo escribir un cuento?', url: 'https://www.goconqr.com/es-ES/p/14541910%E2%80%93C-mo-escribir-un-cuento%E2%80%93', icon: 'fa-link' }
                 ] 
             },
-            { id: 207, title: "Concepto: Moodboard", type: "content", content: `<h3 class="text-lg font-bold text-slate-800 mb-2">El Tablero de Inspiración 🎨🖼️</h3><p class="mb-4"><strong>¿De qué color es tu leyenda?</strong></p><p class="mb-4">El Moodboard es nuestro laboratorio de ideas. Es un collage visual donde reunirás imágenes, texturas, colores y referencias que capturen la atmósfera de tu cuento. No se trata de copiar, sino de encontrar el "tono" visual: ¿Tu historia evoca misterio y oscuridad 🌑, o alegría y magia brillante ✨?</p><p class="mb-4">Úsalo para definir el estilo antes de empezar a diseñar.</p>`, resources: [{ type: 'youtube', title: 'Aprende a inspirarte', url: 'https://www.youtube.com/embed/pOsMqDUOBxg' }] },
+            
+            { id: 207, title: "Concepto: Moodboard", type: "content", content: `<h3 class="text-lg font-bold text-slate-800 mb-2">El Tablero de Inspiración 🎨🖼️</h3><p class="mb-4"><strong>¿De qué color es tu leyenda?</strong></p><p class="mb-4">El Moodboard es nuestro laboratorio de ideas. Es un collage visual donde reunirás imágenes, texturas, colores y referencias que capturen la atmósfera de tu cuento. No se trata de copiar, sino de encontrar el "tono" visual: ¿Tu historia evoca misterio y oscuridad 🌑, o alegría y magia brillante ✨?</p><p class="mb-4">Úsalo para definir el estilo antes de empezar a diseñar.</p>`, resources: [{ type: 'youtube', title: 'Aprende a inspirarte', url: 'https://www.youtube.com/embed/pOsMqDUOBxg' },{ type: 'link', title: 'Cómo hacer un moodboard', url: 'https://miro.com/es/moodboard/que-es-moodboard/', icon: 'fa-link' },{ type: 'link', title: 'Moodboard', url: 'https://es.slideshare.net/slideshow/moodboard-66483327/66483327?utm_source#3', icon: 'fa-link' }] },
             { id: 204, title: "Actividad: Estructura del Cuento", type: "tool-structure", desc: "Define el inicio, nudo y desenlace.", content: "Formulario de estructura." },
             { id: 202, title: "Actividad: Moodboard", type: "tool-moodboard", desc: "Tablero de inspiración.", content: "Crea tu atmósfera visual." },
             { id: 203, title: "Actividad: Storyboard", type: "tool-storyboard", desc: "Guion gráfico.", content: "Dibuja tus escenas." }
         ];
+        /* =============================================================== */
 
         const MODULE_3_STEPS = [
             { id: 301, title: "Introducción", type: "content", content: `<p class="font-bold text-xl mb-4">¡Aventureros! Ha llegado el momento más visual de nuestro viaje. 👁️</p><p class="mb-4">Después de tener lista la historia, ahora vamos a darle color y forma. En esta etapa, combinaremos la <strong>Inteligencia Artificial</strong> y el diseño digital para crear los personajes y escenarios que darán vida a tu libro-álbum.</p><p class="font-bold text-emerald-600">¡Prepárate para transformar tus ideas en imágenes! 🚀</p>` },
-            { id: 302, title: "Concepto: La Imagen Narrativa", type: "content", content: `<p class="mb-4">Antes de empezar a crear, descubramos nuestra herramienta clave:</p><h3 class="text-lg font-bold text-slate-800 mb-2">¿Qué es la Ilustración Narrativa? 🖌️📖</h3><p class="mb-4">Es el arte de contar una historia a través de imágenes. No se trata solo de decorar o "mostrar", sino de <strong>expresar</strong> visualmente la esencia y las emociones del relato. Aquí, cada imagen tiene una misión: complementar lo que dicen las palabras y conectar profundamente con el lector.</p><p class="text-sm text-slate-500 mb-4">👇 A continuación, te dejo unos recursos y ejemplos para que domines este concepto. ¡No olvides revisarlos! 📎👀</p>`, resources: [{ type: 'link', title: 'Cómo aplicar la narración visual', url: 'https://eniversy.com/articulos/articulo-como-aplicar-la-narracion-visual-en-la-creacion-de-contenido-educativo-para-mejorar-la-retencion-del-aprendizaje-5942', icon: 'fa-magic', color: 'bg-link' }] },
+            { id: 302, title: "Concepto: La Imagen Narrativa", type: "content", content: `<p class="mb-4">Antes de empezar a crear, descubramos nuestra herramienta clave:</p><h3 class="text-lg font-bold text-slate-800 mb-2">¿Qué es la Ilustración Narrativa? 🖌️📖</h3><p class="mb-4">Es el arte de contar una historia a través de imágenes. No se trata solo de decorar o "mostrar", sino de <strong>expresar</strong> visualmente la esencia y las emociones del relato. Aquí, cada imagen tiene una misión: complementar lo que dicen las palabras y conectar profundamente con el lector.</p><p class="text-sm text-slate-500 mb-4">👇 A continuación, te dejo unos recursos y ejemplos para que domines este concepto. ¡No olvides revisarlos! 📎👀</p>`, resources: [{ type: 'link', title: 'Cómo aplicar la narración visual', url: 'https://eniversy.com/articulos/articulo-como-aplicar-la-narracion-visual-en-la-creacion-de-contenido-educativo-para-mejorar-la-retencion-del-aprendizaje-5942', icon: 'fa-magic', color: 'bg-link' },{ type: 'link', title: 'Narrativas Visuales y Creatividad', url: 'https://papers.cumincad.org/data/works/att/sigradi2015_10.381.pdf', icon: 'fa-magic', color: 'bg-link' },{ type: 'youtube', title: '¿Qué es la NARRATIVA VISUAL?', url: 'https://youtu.be/n848mJABbBw?si=ifRxoTOvaaz5zJUq' }] },
             { id: 303, title: "Concepto: Identidad Visual", type: "content", content: `<h3 class="text-lg font-bold text-slate-800 mb-2">Manteniendo el Rumbo 🧭✨</h3><p class="mb-4">Para que nuestro libro-álbum se vea profesional, ¡no podemos perder el estilo! La identidad visual se trata de la coherencia: tus personajes y escenarios deben conservar sus rasgos, proporciones y estética en todas las páginas. Esto asegura que todas las imágenes pertenezcan al mismo universo mágico.</p><p class="text-sm text-slate-500 mb-4">👇 Aprende a mantener tu estilo aquí: 📎</p>`, resources: [{ type: 'youtube', title: 'Consistencia de Personajes con IA', url: 'https://www.youtube.com/embed/WpruRl_lP7w' }] },
-            { id: 304, title: "Concepto: Atmósferas", type: "content", content: `<h3 class="text-lg font-bold text-slate-800 mb-2">El Clima de la Aventura 🎨🌡️</h3><p class="mb-4">¿Qué emoción quieres transmitir? <strong>El color es nuestro idioma secreto</strong> para crear atmósferas. Los tonos cálidos (rojos, naranjas) nos llenan de energía y alegría, mientras que los fríos (azules, violetas) evocan calma o misterio. ¡Juega con las luces y sombras para definir el sentimiento de tu historia!.</p><p class="text-sm text-slate-500 mb-4">👇 Mira cómo usar el color aquí:</p>`, resources: [{ type: 'youtube', title: 'Psicología del Color en la Narrativa', url: 'https://www.youtube.com/embed/mpJuIf3vrRM' }] },
-            { id: 305, title: "Concepto: Composición", type: "content", content: `<h3 class="text-lg font-bold text-slate-800 mb-2">Organizando el Mapa 🗺️👁️</h3><p class="mb-4">¡Atención, exploradores! No basta con tener buenos elementos, hay que saber ubicarlos. La composición es la forma en que organizamos los personajes y objetos dentro de la imagen para guiar la mirada del espectador. Al diseñar en Canva, busca el equilibrio y usa el espacio para crear un ritmo que haga brillar tu escena.</p><p class="text-sm text-slate-500 mb-4">👇 Profundiza aquí con estos ejemplos: 📎</p>`, resources: [{ type: 'youtube', title: 'Reglas Básicas de Composición', url: 'https://www.youtube.com/embed/J5tZqRbmjXM' }] },
-            { id: 306, title: "Concepto: Prompt IA", type: "content", content: `<p class="mb-4">Hoy sumamos una herramienta poderosa a nuestra mochila: la <strong>Inteligencia Artificial</strong>. Esta tecnología es la que nos ayudará a ilustrar nuestra historia, pero para que ella pueda crear la magia que necesitas, primero debes saber cómo "hablarle" correctamente.</p><h3 class="text-lg font-bold text-slate-800 mb-2">El secreto es hacer un buen Prompt: 📝🔮</h3><p class="mb-4">Así se le llama a la instrucción o mensaje detallado que le escribes. Piensa en la IA como un artista digital que sigue tus órdenes: mientras más específico seas describiendo lo que imaginas, mejor será el resultado que recibirás de tu nueva aliada.</p><p class="text-sm text-slate-500 mb-4">👇 Aprende aquí cómo pedirle ayuda: 📎👀</p>`, resources: [{ type: 'youtube', title: 'Cómo escribir Prompts efectivos', url: 'https://www.youtube.com/embed/SUCVgg57DgA' }] },
+            { id: 304, title: "Concepto: Atmósferas", type: "content", content: `<h3 class="text-lg font-bold text-slate-800 mb-2">El Clima de la Aventura 🎨🌡️</h3><p class="mb-4">¿Qué emoción quieres transmitir? <strong>El color es nuestro idioma secreto</strong> para crear atmósferas. Los tonos cálidos (rojos, naranjas) nos llenan de energía y alegría, mientras que los fríos (azules, violetas) evocan calma o misterio. ¡Juega con las luces y sombras para definir el sentimiento de tu historia!.</p><p class="text-sm text-slate-500 mb-4">👇 Mira cómo usar el color aquí:</p>`, resources: [{ type: 'youtube', title: 'Psicología del Color en la Narrativa', url: 'https://www.youtube.com/embed/mpJuIf3vrRM' },{ type: 'link', title: 'La psicología del color', url: 'https://co.pinterest.com/pin/140806234351790/', icon: 'fa-link' }] },
+            { id: 305, title: "Concepto: Composición", type: "content", content: `<h3 class="text-lg font-bold text-slate-800 mb-2">Organizando el Mapa 🗺️👁️</h3><p class="mb-4">¡Atención, exploradores! No basta con tener buenos elementos, hay que saber ubicarlos. La composición es la forma en que organizamos los personajes y objetos dentro de la imagen para guiar la mirada del espectador. Al diseñar en Canva, busca el equilibrio y usa el espacio para crear un ritmo que haga brillar tu escena.</p><p class="text-sm text-slate-500 mb-4">👇 Profundiza aquí con estos ejemplos: 📎</p>`, resources: [{ type: 'youtube', title: 'Reglas Básicas de Composición', url: 'https://www.youtube.com/embed/J5tZqRbmjXM' },{ type: 'link', title: 'Reglas de composición', url: 'https://es.pinterest.com/pin/67272588179294884/', icon: 'fa-link' },] },
+            { id: 306, title: "Concepto: Prompt IA", type: "content", content: `<p class="mb-4">Hoy sumamos una herramienta poderosa a nuestra mochila: la <strong>Inteligencia Artificial</strong>. Esta tecnología es la que nos ayudará a ilustrar nuestra historia, pero para que ella pueda crear la magia que necesitas, primero debes saber cómo "hablarle" correctamente.</p><h3 class="text-lg font-bold text-slate-800 mb-2">El secreto es hacer un buen Prompt: 📝🔮</h3><p class="mb-4">Así se le llama a la instrucción o mensaje detallado que le escribes. Piensa en la IA como un artista digital que sigue tus órdenes: mientras más específico seas describiendo lo que imaginas, mejor será el resultado que recibirás de tu nueva aliada.</p><p class="text-sm text-slate-500 mb-4">👇 Aprende aquí cómo pedirle ayuda: 📎👀</p>`, resources: [{ type: 'youtube', title: 'Cómo escribir Prompts efectivos', url: 'https://www.youtube.com/embed/SUCVgg57DgA' },{ type: 'link', title: '¿Qué es un prompt?', url: 'https://sherpacampus.com/inteligencia-artificial/que-es-prompt-como-generarlos-ejemplos/', icon: 'fa-link' }] },
             { id: 307, title: "Actividad: Ficha de Personajes", type: "tool-character-sheet", desc: "Define el arte y los rasgos de tu personaje principal.", content: "Utiliza la ficha para definir la personalidad, apariencia y estilo de ilustración de tu personaje principal. Esto te ayudará a generar Prompts consistentes." },
+            
+            /* AJUSTE: NUEVA ACTIVIDAD AGREGADA */
             { id: 308, title: "Actividad: Creación de Ilustraciones", type: "content", content: `<p class="font-bold text-xl mb-4">¡Aventureros, Llegó el momento de traer su leyenda a la vida digital! 🎨✨</p><p class="mb-4">Vamos a transformar sus conceptos escritos en escenas terminadas en un solo flujo creativo.</p><h3 class="text-lg font-bold text-slate-800 mb-2">¿Tu tarea? 🎯</h3><p class="mb-4">Primero, utiliza la magia de tu <strong>Aliada IA</strong> (Gemini o ChatGPT) para generar los recursos visuales: crea las imágenes de tu personaje en 3 o 4 poses distintas y los escenarios donde vivirá su historia, asegurándote estrictamente de mantener el mismo estilo artístico en todo para dar coherencia a tu mundo.</p><p class="mb-4">Con tus "actores" y "sets" listos, <strong>dirígete a Canva</strong> para el Arte de la Composición: une los personajes con los fondos, agrega el texto narrativo y utiliza efectos (luces o sombras) para integrar todo visualmente.</p><p class="font-bold text-indigo-600">Al terminar, guarda cada página como una imagen individual, ¡listas para el gran montaje final! 🚀</p>`, resources: [{ title: 'Ir a Canva', url: 'https://www.canva.com', icon: 'fa-paint-brush' }] }
         ];
 
@@ -432,6 +443,7 @@
         ];
 
         // --- UTILS ---
+        // AJUSTE: Optimización de imágenes para evitar error de límite de memoria en base de datos
         const processImage = (file, callback) => {
             if (!file) return;
             const reader = new FileReader();
@@ -441,6 +453,7 @@
                     const canvas = document.createElement('canvas');
                     const ctx = canvas.getContext('2d');
                     
+                    // CAMBIO 1: Reducimos el ancho máximo de 800 a 480px (Suficiente para el libro digital)
                     const MAX_WIDTH = 480; 
                     let width = img.width; let height = img.height;
                     
@@ -449,12 +462,16 @@
                     canvas.width = width; canvas.height = height;
                     ctx.drawImage(img, 0, 0, width, height);
                     
+                    // CAMBIO 2: Bajamos la calidad de 0.7 a 0.5 para reducir el peso del archivo
                     callback(canvas.toDataURL('image/jpeg', 0.5)); 
                 }; img.src = e.target.result;
             }; reader.readAsDataURL(file);
         };
         const MASTER_TEMPLATE = { title: "Nuevo Libro", pages: [{ id: 'c1', type: 'structure', front: { type: 'image-page', bg: 'https://github.com/libroalbum/crear-libro-album-digital/blob/main/plantilla%20portada.png?raw=true' }, back: { type: 'endpaper', bg: 'https://github.com/libroalbum/crear-libro-album-digital/blob/main/plantilla%20paginas%20guardas.png?raw=true' } }, { id: 'c2', type: 'structure', front: { type: 'endpaper', bg: 'https://github.com/libroalbum/crear-libro-album-digital/blob/main/plantilla%20paginas%20guardas.png?raw=true' }, back: { type: 'text-page', title: 'Hoja de Respeto', text: '(Título)' } }, { id: 'c3', type: 'structure', front: { type: 'text-page', title: 'Créditos', text: 'Autor: Tu Nombre\nAño: 2024' }, back: { type: 'text-page', title: 'Dedicatoria', text: 'Para...' } }, { id: 'p1', type: 'content', front: { type: 'image-page', bg: 'https://github.com/libroalbum/crear-libro-album-digital/blob/main/plantilla%20cuerpo.png?raw=true' }, back: { type: 'image-page', bg: 'https://github.com/libroalbum/crear-libro-album-digital/blob/main/plantilla%20cuerpo.png?raw=true' } }, { id: 'end', type: 'structure', front: { type: 'endpaper', bg: 'https://github.com/libroalbum/crear-libro-album-digital/blob/main/plantilla%20paginas%20guardas.png?raw=true' }, back: { type: 'image-page', bg: 'https://github.com/libroalbum/crear-libro-album-digital/blob/main/plantilla%20contraportada.png?raw=true' } }] };
 
+        // --- COMPONENTES (MODULE DETAIL VIEW) ---
+        
+        // AJUSTE: Nuevo Componente de Notificación Personalizada (Estética de la Marca)
         const NotificationToast = ({ message, type = 'success', onClose }) => {
             useEffect(() => {
                 const timer = setTimeout(onClose, 3000); // Se cierra solo a los 3 segundos
@@ -480,28 +497,41 @@
             );
         };
 
+        // NUEVO COMPONENTE: INTRODUCCIÓN DE ACTIVIDAD (Ventana Emergente)
         const ActivityIntro = ({ title, text, children }) => {
             const [show, setShow] = useState(true);
             
+            // Si el usuario ya le dio "Entendido", mostramos el contenido directo
             if (!show) return children;
 
             return (
                 <div className="h-full w-full relative">
+                    {/* MODAL DE INTRODUCCIÓN */}
                     <div className="absolute inset-0 flex items-center justify-center bg-slate-900/80 backdrop-blur-sm p-4 z-[100]" style={{animation: 'fadeIn 0.3s'}}>
                         <div className="bg-white rounded-2xl max-w-lg w-full p-8 text-center border-4 border-indigo-500 shadow-2xl relative overflow-hidden animation-pop-in">
+                            {/* Decoración superior */}
                             <div className="absolute top-0 left-0 w-full h-4 bg-gradient-to-r from-indigo-500 to-pink-500"></div>
+                            
+                            {/* Círculo con personaje */}
                             <div className="w-24 h-24 bg-green-100 rounded-full mx-auto mb-4 flex items-end justify-center overflow-hidden border-4 border-white shadow-md relative -mt-2">
                                  <img src="https://github.com/libroalbum/libro-lbum-pedag-gico/blob/main/images/personaje%20derecha.png?raw=true" className="w-20 object-contain" alt="Personaje" />
                             </div>
+                            
                             <h2 className="text-3xl font-bold text-indigo-700 font-display mb-4">{title}</h2>
                             <div className="text-slate-600 mb-8 font-sans text-lg leading-relaxed">
                                 {text}
                             </div>
-                            <button onClick={() => setShow(false)} className="bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-bold py-3 px-10 rounded-full shadow-lg hover:scale-105 hover:shadow-xl transition transform text-lg">
+                            
+                            <button 
+                                onClick={() => setShow(false)} 
+                                className="bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-bold py-3 px-10 rounded-full shadow-lg hover:scale-105 hover:shadow-xl transition transform text-lg"
+                            >
                                 ¡ENTENDIDO, VAMOS!
                             </button>
                         </div>
                     </div>
+                    
+                    {/* CONTENIDO DE LA ACTIVIDAD (Oculto visualmente o detrás) */}
                     <div className="h-full w-full opacity-20 pointer-events-none filter blur-sm">
                         {children}
                     </div>
@@ -509,12 +539,15 @@
             );
         };
 
-        // --- COMPONENTES ORIGINALES ---
+        // --- COMPONENTES ORIGINALES ACTUALIZADOS (SIN ESCALADO FIJO) ---
+
         function MoodboardComponent({ user }) {
             const canvasRef = useRef(null); 
             const [isSaving, setIsSaving] = useState(false); 
             const [isPasting, setIsPasting] = useState(false); 
             const zIndexCounter = useRef(100);
+            
+            // Estado para la notificación
             const [notification, setNotification] = useState(null);
 
             useEffect(() => { const loadData = async () => { if (!user) return; try { const docSnap = await getDoc(doc(db, 'artifacts', 'libroalbum-app', 'users', user.uid, 'moodboards', 'main')); if (docSnap.exists()) { restoreBoard(docSnap.data().items); } } catch (e) { console.error("Error moodboard", e); } }; loadData(); const handlePaste = (e) => { const items = e.clipboardData.items; for (let i = 0; i < items.length; i++) { if (items[i].type.indexOf('image') !== -1) { const blob = items[i].getAsFile(); setIsPasting(true); processImage(blob, (base64) => { createImageElement(base64); setIsPasting(false); }); break; } } }; document.addEventListener('paste', handlePaste); return () => document.removeEventListener('paste', handlePaste); }, [user]);
@@ -527,13 +560,59 @@
                 let startX = e.type.includes('mouse') ? e.clientX : e.touches[0].clientX; 
                 let startY = e.type.includes('mouse') ? e.clientY : e.touches[0].clientY; 
                 let startLeft = div.offsetLeft; let startTop = div.offsetTop; 
-                const move = (ev) => { ev.preventDefault(); const cx = ev.type.includes('mouse') ? ev.clientX : ev.touches[0].clientX; const cy = ev.type.includes('mouse') ? ev.clientY : ev.touches[0].clientY; div.style.left = (startLeft + cx - startX) + 'px'; div.style.top = (startTop + cy - startY) + 'px'; }; 
+                const move = (ev) => { 
+                    ev.preventDefault(); 
+                    const cx = ev.type.includes('mouse') ? ev.clientX : ev.touches[0].clientX; 
+                    const cy = ev.type.includes('mouse') ? ev.clientY : ev.touches[0].clientY; 
+                    // RESTAURADO: Cálculo directo sin escala
+                    div.style.left = (startLeft + cx - startX) + 'px'; 
+                    div.style.top = (startTop + cy - startY) + 'px'; 
+                }; 
                 const stop = () => { document.removeEventListener('mousemove', move); document.removeEventListener('mouseup', stop); document.removeEventListener('touchmove', move); document.removeEventListener('touchend', stop); }; document.addEventListener('mousemove', move); document.addEventListener('mouseup', stop); document.addEventListener('touchmove', move, { passive: false }); document.addEventListener('touchend', stop); }; div.onmousedown = startDrag; div.ontouchstart = startDrag; return div; };
             
             const addControls = (el) => { 
+                // Botón Eliminar
                 const delBtn = document.createElement('div'); delBtn.className = 'handle-btn delete-handle'; delBtn.innerHTML = '<i class="fas fa-times"></i>'; delBtn.onclick = (e) => { e.stopPropagation(); el.remove(); }; el.appendChild(delBtn); 
+                
+                // Botón Rotar
                 const rotBtn = document.createElement('div'); rotBtn.className = 'handle-btn rotate-handle'; rotBtn.innerHTML = '<i class="fas fa-sync-alt"></i>'; rotBtn.onmousedown = (e) => { e.stopPropagation(); const rect = el.getBoundingClientRect(); const centerX = rect.left + rect.width / 2; const centerY = rect.top + rect.height / 2; const move = (ev) => { const cx = ev.clientX; const cy = ev.clientY; const angle = Math.atan2(cy - centerY, cx - centerX); el.style.transform = `rotate(${angle}rad)`; }; const stop = () => { document.removeEventListener('mousemove', move); document.removeEventListener('mouseup', stop); document.removeEventListener('touchmove', move); document.removeEventListener('touchend', stop); }; document.addEventListener('mousemove', move); document.addEventListener('mouseup', stop); document.addEventListener('touchmove', move, { passive: false }); document.addEventListener('touchend', stop); }; el.appendChild(rotBtn); 
-                const resBtn = document.createElement('div'); resBtn.className = 'handle-btn resize-handle'; resBtn.innerHTML = '<i class="fas fa-expand"></i>'; resBtn.onmousedown = (e) => { e.stopPropagation(); e.preventDefault(); const startWidth = el.offsetWidth; const startHeight = el.offsetHeight; const rect = el.getBoundingClientRect(); const centerX = rect.left + rect.width / 2; const centerY = rect.top + rect.height / 2; const startDist = Math.hypot(e.clientX - centerX, e.clientY - centerY); const move = (ev) => { const currentDist = Math.hypot(ev.clientX - centerX, ev.clientY - centerY); const scale = currentDist / startDist; const newWidth = Math.max(50, startWidth * scale); const newHeight = Math.max(50, startHeight * scale); el.style.width = `${newWidth}px`; el.style.height = `${newHeight}px`; }; const stop = () => { document.removeEventListener('mousemove', move); document.removeEventListener('mouseup', stop); }; document.addEventListener('mousemove', move); document.addEventListener('mouseup', stop); }; el.appendChild(resBtn);
+
+                // AJUSTE: Botón de Escalar (Nuevo)
+                const resBtn = document.createElement('div'); 
+                resBtn.className = 'handle-btn resize-handle'; 
+                resBtn.innerHTML = '<i class="fas fa-expand"></i>'; 
+                resBtn.onmousedown = (e) => {
+                    e.stopPropagation();
+                    e.preventDefault();
+                    
+                    const startWidth = el.offsetWidth;
+                    const startHeight = el.offsetHeight;
+                    const rect = el.getBoundingClientRect();
+                    const centerX = rect.left + rect.width / 2;
+                    const centerY = rect.top + rect.height / 2;
+                    const startDist = Math.hypot(e.clientX - centerX, e.clientY - centerY);
+
+                    const move = (ev) => {
+                        const currentDist = Math.hypot(ev.clientX - centerX, ev.clientY - centerY);
+                        const scale = currentDist / startDist;
+                        
+                        // Escalado proporcional para evitar deformación
+                        const newWidth = Math.max(50, startWidth * scale);
+                        const newHeight = Math.max(50, startHeight * scale);
+                        
+                        el.style.width = `${newWidth}px`;
+                        el.style.height = `${newHeight}px`;
+                    };
+
+                    const stop = () => {
+                        document.removeEventListener('mousemove', move);
+                        document.removeEventListener('mouseup', stop);
+                    };
+                    
+                    document.addEventListener('mousemove', move);
+                    document.addEventListener('mouseup', stop);
+                };
+                el.appendChild(resBtn);
             };
 
             const addText = () => { const el = createBoardElement('text'); canvasRef.current.appendChild(el); }; const createImageElement = (src) => { const el = createBoardElement('image'); const img = document.createElement('img'); img.src = src; img.ondragstart = () => false; el.appendChild(img); addControls(el); canvasRef.current.appendChild(el); }; const handleImageUpload = (e) => { const file = e.target.files[0]; if(file) { setIsPasting(true); processImage(file, (base64) => { createImageElement(base64); setIsPasting(false); }); e.target.value = ''; } }; const clearBoard = () => { if(confirm("¿Borrar todo?")) canvasRef.current.innerHTML = '<p style="margin-top:20px; color:#ccc; text-align:center;">Copia y pega aquí los recursos que necesites para crear tu tablero de ideas</p>'; }; const downloadImage = () => { document.querySelectorAll('.board-item').forEach(i => i.classList.remove('selected')); html2canvas(document.querySelector('.moodboard-wrapper'), { useCORS: true, scale: 2 }).then(canvas => { const link = document.createElement('a'); link.download = 'mi-moodboard.png'; link.href = canvas.toDataURL(); link.click(); }); }; 
@@ -544,6 +623,7 @@
                 canvasRef.current.querySelectorAll('.board-item').forEach(el => { const isText = el.classList.contains('text-item'); items.push({ type: isText ? 'text' : 'image', left: el.style.left, top: el.style.top, transform: el.style.transform, zIndex: el.style.zIndex, width: el.style.width, height: el.style.height, content: isText ? el.querySelector('.text-content').innerText : el.querySelector('img').src }); }); 
                 try { 
                     await setDoc(doc(db, 'artifacts', 'libroalbum-app', 'users', user.uid, 'moodboards', 'main'), { items }); 
+                    // AJUSTE: Usar nueva notificación visual
                     setNotification({ message: "Tu Moodboard se guardó en la nube correctamente." });
                 } catch(e) { 
                     setNotification({ message: "Error: " + e.message, type: 'error' });
@@ -555,7 +635,9 @@
             
             return (
                 <div className="moodboard-wrapper relative h-full w-full">
+                    {/* Renderizado de Notificación */}
                     {notification && <NotificationToast message={notification.message} type={notification.type} onClose={() => setNotification(null)} />}
+                    
                     {isPasting && <div className="absolute top-4 left-1/2 -translate-x-1/2 bg-black/70 text-white px-4 py-2 rounded-full z-50 animate-pulse"><i className="fas fa-spinner fa-spin mr-2"></i> Procesando imagen...</div>}
                     <div id="doodle-mat">
                         <div id="mat-header"><h1 id="mat-title">MOOD BOARD</h1></div>
@@ -565,6 +647,7 @@
                             <label className="tool-btn" title="Subir Imagen"><i className="fas fa-image"></i><input type="file" hidden accept="image/*" onChange={handleImageUpload}/></label>
                             <button className="tool-btn" onClick={clearBoard} title="Limpiar"><i className="fas fa-trash-alt"></i></button>
                             <button className="tool-btn" onClick={downloadImage} title="Descargar"><i className="fas fa-download"></i></button>
+                            {/* AJUSTE: Icono cambiado a Disquete (fa-save) */}
                             <button className="tool-btn" id="btn-save-cloud" onClick={saveToCloud} disabled={isSaving} title="Guardar"><i className={`fas ${isSaving ? 'fa-spinner fa-spin' : 'fa-save'}`}></i></button>
                         </div>
                     </div>
@@ -577,28 +660,51 @@
             return (
                 <div className="note" draggable onDragStart={(e) => onDragStart(e, index)} onDragOver={(e) => e.preventDefault()} onDrop={(e) => onDrop(e, index)} style={{ backgroundColor: note.color }}>
                     <div className="note-header">
-                        <label className="page-toggle"><input type="checkbox" checked={note.isDouble || false} onChange={(e) => updateNote(note.id, 'isDouble', e.target.checked)} /> Doble Pág.</label>
-                        <div className="scene-badge"># <input type="number" className="scene-number-input" value={index + 1} readOnly style={{width:'30px', background:'transparent', border:'none', textAlign:'center', fontWeight:'bold'}}/></div>
+                        <label className="page-toggle">
+                            <input type="checkbox" checked={note.isDouble || false} onChange={(e) => updateNote(note.id, 'isDouble', e.target.checked)} /> 
+                            Doble Pág.
+                        </label>
+                        <div className="scene-badge"># 
+                            <input type="number" className="scene-number-input" value={index + 1} readOnly style={{width:'30px', background:'transparent', border:'none', textAlign:'center', fontWeight:'bold'}}/>
+                        </div>
                     </div>
                     <div className="note-body">
                         <div className="field-label"><i className="fa-solid fa-video"></i> Descripción de escena</div>
-                        <div className="editable-area scene-input" contentEditable suppressContentEditableWarning onInput={(e) => updateNote(note.id, 'scene', e.currentTarget.innerText)} style={{minHeight: '50px', marginBottom:'8px'}}>{note.scene}</div>
+                        <div className="editable-area scene-input" contentEditable suppressContentEditableWarning 
+                             onInput={(e) => updateNote(note.id, 'scene', e.currentTarget.innerText)} 
+                             style={{minHeight: '50px', marginBottom:'8px'}}>
+                            {note.scene}
+                        </div>
                         <div className="field-label"><i className="fa-solid fa-comments"></i> Diálogo</div>
-                        <div className="editable-area dialogue-input" contentEditable suppressContentEditableWarning onInput={(e) => updateNote(note.id, 'dialog', e.currentTarget.innerText)} style={{minHeight: '50px', fontStyle:'italic'}}>{note.dialog}</div>
+                        <div className="editable-area dialogue-input" contentEditable suppressContentEditableWarning 
+                             onInput={(e) => updateNote(note.id, 'dialog', e.currentTarget.innerText)}
+                             style={{minHeight: '50px', fontStyle:'italic'}}>
+                            {note.dialog}
+                        </div>
                     </div>
                     <div className="note-controls">
-                        <div className="color-picker" style={{display:'flex', gap:'4px'}}>{colors.map(c => (<div key={c} className="color-dot" style={{ backgroundColor: c }} onClick={() => updateNote(note.id, 'color', c)}></div>))}</div>
-                        <button className="btn-delete" onClick={() => deleteNote(note.id)} style={{background:'rgba(255,255,255,0.5)', width:'28px', height:'28px', borderRadius:'50%', display:'flex', alignItems:'center', justifyContent:'center', color:'#d32f2f'}}><i className="fa-solid fa-trash-can"></i></button>
+                        <div className="color-picker" style={{display:'flex', gap:'4px'}}>
+                            {colors.map(c => (
+                                <div key={c} className="color-dot" style={{ backgroundColor: c }} onClick={() => updateNote(note.id, 'color', c)}></div>
+                            ))}
+                        </div>
+                        <button className="btn-delete" onClick={() => deleteNote(note.id)} style={{background:'rgba(255,255,255,0.5)', width:'28px', height:'28px', borderRadius:'50%', display:'flex', alignItems:'center', justifyContent:'center', color:'#d32f2f'}}>
+                            <i className="fa-solid fa-trash-can"></i>
+                        </button>
                     </div>
                 </div>
             );
         };
 
+        // --- STORYBOARD COMPONENT (DISEÑO RESTAURADO SIN ESCALADO) ---
         function StoryboardComponent({ user }) {
             const [notes, setNotes] = useState([]);
             const [draggedIndex, setDraggedIndex] = useState(null);
             const [isSaving, setIsSaving] = useState(false);
+            
+            // Estado para la notificación
             const [notification, setNotification] = useState(null);
+            
             const PALETTE = ['#FFEB3B', '#FF4081', '#00E5FF', '#76FF03', '#E040FB', '#FF9100'];
             const generateId = () => '_' + Math.random().toString(36).substr(2, 9) + Date.now().toString(36);
             
@@ -611,75 +717,141 @@
                                 const loadedNotes = docSnap.data().notes.map((n, i) => ({ ...n, id: n.id || generateId() + i }));
                                 setNotes(loadedNotes);
                             } else {
-                                const initialNotes = Array.from({ length: 10 }, (_, i) => ({ id: generateId() + i, scene: "", dialog: "", color: PALETTE[i % PALETTE.length], isDouble: false }));
+                                const initialNotes = Array.from({ length: 10 }, (_, i) => ({
+                                    id: generateId() + i, scene: "", dialog: "", color: PALETTE[i % PALETTE.length], isDouble: false
+                                }));
                                 setNotes(initialNotes);
                             }
                         } catch (e) { console.error(e); }
                     } else {
-                        const initialNotes = Array.from({ length: 10 }, (_, i) => ({ id: generateId() + i, scene: "", dialog: "", color: PALETTE[i % PALETTE.length], isDouble: false }));
+                        const initialNotes = Array.from({ length: 10 }, (_, i) => ({
+                            id: generateId() + i, scene: "", dialog: "", color: PALETTE[i % PALETTE.length], isDouble: false
+                        }));
                         setNotes(initialNotes);
                     }
                 };
                 loadData();
             }, [user]);
 
-            const addNote = () => { const nextColor = PALETTE[notes.length % PALETTE.length]; const newNote = { id: generateId(), scene: "", dialog: "", color: nextColor, isDouble: false }; setNotes([...notes, newNote]); };
-            const updateNote = (id, field, value) => { setNotes(prev => prev.map(n => n.id === id ? { ...n, [field]: value } : n)); };
-            const deleteNote = (id) => { if(window.confirm("¿Eliminar escena?")) setNotes(prev => prev.filter(n => n.id !== id)); };
+            const addNote = () => {
+                const nextColor = PALETTE[notes.length % PALETTE.length];
+                const newNote = { id: generateId(), scene: "", dialog: "", color: nextColor, isDouble: false };
+                setNotes([...notes, newNote]);
+            };
+
+            const updateNote = (id, field, value) => {
+                setNotes(prev => prev.map(n => n.id === id ? { ...n, [field]: value } : n));
+            };
+
+            const deleteNote = (id) => {
+                if(window.confirm("¿Eliminar escena?")) setNotes(prev => prev.filter(n => n.id !== id));
+            };
+
             const saveToCloud = async () => {
                 if (!user) return setNotification({ message: "Debes iniciar sesión para guardar.", type: 'error' });
                 setIsSaving(true);
                 try {
                     await setDoc(doc(db, 'artifacts', 'libroalbum-app', 'users', user.uid, 'storyboards', 'main'), { notes });
+                    // AJUSTE: Notificación visual
                     setNotification({ message: "Tu Storyboard se guardó correctamente." });
-                } catch(e) { setNotification({ message: "Error: " + e.message, type: 'error' }); }
+                } catch(e) { 
+                    setNotification({ message: "Error: " + e.message, type: 'error' });
+                }
                 setIsSaving(false);
             };
-            const downloadImage = () => { const wrapper = document.querySelector('.storyboard-wrapper'); window.html2canvas(wrapper, { scale: 2 }).then(canvas => { const link = document.createElement('a'); link.download = 'storyboard.png'; link.href = canvas.toDataURL(); link.click(); }); };
+
+            const downloadImage = () => {
+                const wrapper = document.querySelector('.storyboard-wrapper');
+                window.html2canvas(wrapper, { scale: 2 }).then(canvas => {
+                    const link = document.createElement('a'); link.download = 'storyboard.png'; link.href = canvas.toDataURL(); link.click();
+                });
+            };
+
             const handleDragStart = (e, index) => { setDraggedIndex(index); e.dataTransfer.effectAllowed = "move"; };
             const handleDrop = (e, dropIndex) => { e.preventDefault(); if (draggedIndex === null || draggedIndex === dropIndex) return; const newNotes = [...notes]; const [movedNote] = newNotes.splice(draggedIndex, 1); newNotes.splice(dropIndex, 0, movedNote); setNotes(newNotes); setDraggedIndex(null); };
 
             return (
                 <div className="storyboard-wrapper w-full h-full">
+                    {/* Renderizado de Notificación */}
                     {notification && <NotificationToast message={notification.message} type={notification.type} onClose={() => setNotification(null)} />}
+                    
                     <div id="sb-toolbar">
                         <button className="btn-modern bg-white text-gray-600 border border-gray-200 text-sm" onClick={addNote}><i className="fa-solid fa-plus mr-2"></i> Nueva Nota</button>
                         <button className="btn-modern bg-white text-gray-600 border border-gray-200 text-sm" onClick={downloadImage}><i className="fa-solid fa-download mr-2"></i> Descargar</button>
-                        <button className="btn-modern bg-indigo-600 text-white text-sm" onClick={saveToCloud} disabled={isSaving}><i className={`fas ${isSaving ? 'fa-spinner fa-spin' : 'fa-save'} mr-2`}></i> Guardar en Nube</button>
+                        <button className="btn-modern bg-indigo-600 text-white text-sm" onClick={saveToCloud} disabled={isSaving}>
+                            <i className={`fas ${isSaving ? 'fa-spinner fa-spin' : 'fa-save'} mr-2`}></i> Guardar en Nube
+                        </button>
                     </div>
-                    <div id="sb-board">{notes.map((note, index) => (<Note key={note.id} note={note} index={index} updateNote={updateNote} deleteNote={deleteNote} onDragStart={handleDragStart} onDrop={handleDrop} />))}</div>
+                    <div id="sb-board">
+                        {notes.map((note, index) => (
+                            <Note key={note.id} note={note} index={index} updateNote={updateNote} deleteNote={deleteNote} onDragStart={handleDragStart} onDrop={handleDrop} />
+                        ))}
+                    </div>
                 </div>
             );
         }
 
         const ModuleDetailView = ({ module, onBack, user, onBookEdit, onSelectModule }) => {
             const [activeStepId, setActiveStepId] = useState(module.initialStepId || (module.steps[0] ? module.steps[0].id : null));
-            const [isSidebarCollapsed, setIsSidebarCollapsed] = useState(false);
+            const [isSidebarCollapsed, setIsSidebarCollapsed] = useState(false); // Inicia ABIERTO como solicitado
+            
+            // ESTADO PARA EL VISOR DE RECURSOS (MODAL)
             const [viewingResource, setViewingResource] = useState(null);
             
             useEffect(() => {
-                if (module.initialStepId) { setActiveStepId(module.initialStepId); } else if (module.steps.length > 0) { setActiveStepId(module.steps[0].id); }
+                if (module.initialStepId) {
+                    setActiveStepId(module.initialStepId);
+                } else if (module.steps.length > 0) {
+                    setActiveStepId(module.steps[0].id);
+                }
+                // Aseguramos que empiece abierto al entrar
                 setIsSidebarCollapsed(false);
             }, [module]);
 
-            const handleStepSelect = (stepId) => { setActiveStepId(stepId); setViewingResource(null); if (!isSidebarCollapsed) { setIsSidebarCollapsed(true); } };
+            // MANEJADOR DE SELECCIÓN CON AUTO-CIERRE INSTANTÁNEO
+            const handleStepSelect = (stepId) => {
+                setActiveStepId(stepId);
+                setViewingResource(null); // Cerrar modal si se cambia de paso
+                
+                // Si la barra está abierta, la cerramos inmediatamente para dar espacio al contenido
+                if (!isSidebarCollapsed) {
+                    setIsSidebarCollapsed(true);
+                }
+            };
+
             const activeStep = module.steps.find(s => s.id === activeStepId) || module.steps[0];
+            
+            // Lógica para detectar el paso siguiente
             const activeStepIdx = module.steps.findIndex(s => s.id === activeStep.id);
             const nextStep = module.steps[activeStepIdx + 1];
+            // AJUSTE: Definimos también el paso anterior para la flecha izquierda
             const prevStep = module.steps[activeStepIdx - 1];
+
+            // AJUSTE: Lógica para detectar el SIGUIENTE MÓDULO
             const currentModuleIdx = MODULES_DATA.findIndex(m => m.id === module.id);
             const nextModule = MODULES_DATA[currentModuleIdx + 1];
 
+            // AJUSTE: Navegación con Teclado (Flechas)
             useEffect(() => {
                 const handleArrowNavigation = (e) => {
+                    // Evitar que cambie de página si el usuario está escribiendo en un input o nota
                     if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.isContentEditable) return;
-                    if (e.key === 'ArrowRight') { if (nextStep) handleStepSelect(nextStep.id); else if (nextModule) onSelectModule(nextModule); }
-                    if (e.key === 'ArrowLeft' && prevStep) { handleStepSelect(prevStep.id); }
+
+                    if (e.key === 'ArrowRight') {
+                        if (nextStep) handleStepSelect(nextStep.id);
+                        else if (nextModule) onSelectModule(nextModule); // Saltar al siguiente módulo
+                    }
+                    if (e.key === 'ArrowLeft' && prevStep) {
+                        handleStepSelect(prevStep.id);
+                    }
                 };
-                window.addEventListener('keydown', handleArrowNavigation); return () => window.removeEventListener('keydown', handleArrowNavigation);
-            }, [nextStep, prevStep, activeStepId, nextModule]);
+
+                window.addEventListener('keydown', handleArrowNavigation);
+                return () => window.removeEventListener('keydown', handleArrowNavigation);
+            }, [nextStep, prevStep, activeStepId, nextModule]); // Se actualiza cuando cambian los pasos o módulos disponibles
 
             if (!activeStep) return <div className="p-10 text-center">No hay contenido disponible en este módulo.</div>;
+
             const isTool = activeStep.type.includes('tool') || activeStep.type === 'quiz';
 
             return (
@@ -687,10 +859,14 @@
                     <div className={`path-sidebar ${isSidebarCollapsed ? 'collapsed' : ''}`}>
                         <div className="p-4 border-b border-gray-200 flex items-center gap-3 bg-white">
                             <button onClick={onBack} className="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition"><i className="fas fa-arrow-left"></i></button>
-                            <div><h2 className="text-[10px] uppercase tracking-widest text-primary font-bold">MÓDULO {module.id}</h2><h1 className="text-base font-display font-bold text-slate-800 leading-tight truncate w-48">{module.subtitle}</h1></div>
+                            <div>
+                                <h2 className="text-[10px] uppercase tracking-widest text-primary font-bold">MÓDULO {module.id}</h2>
+                                <h1 className="text-base font-display font-bold text-slate-800 leading-tight truncate w-48">{module.subtitle}</h1>
+                            </div>
                         </div>
                         <div className="timeline-scroll">
                             {module.steps.map((step, idx) => {
+                                /* AJUSTE: Ahora detectamos 'Actividad' en el título para pintarlo naranja aunque sea contenido de texto */
                                 const isStepActivity = step.type.includes('tool') || step.type === 'quiz' || step.title.includes('Actividad');
                                 return (
                                     <div key={step.id} className={`timeline-step ${isStepActivity ? 'type-activity' : 'type-theory'} ${activeStep.id === step.id ? 'active' : ''}`} onClick={() => handleStepSelect(step.id)}>
@@ -705,47 +881,225 @@
                             })}
                         </div>
                     </div>
-                    <div className={`absolute left-0 top-1/2 -translate-y-1/2 z-[120] mobile-toggle-wrapper ${isSidebarCollapsed ? 'is-closed' : 'is-open'}`} style={{left: isSidebarCollapsed ? '20px' : '325px', transition: 'left 0.3s'}}>
-                        <button onClick={() => setIsSidebarCollapsed(!isSidebarCollapsed)} className={`collapse-toggle ${isSidebarCollapsed ? 'attention' : ''}`} title={isSidebarCollapsed ? "Mostrar Ruta" : "Ocultar Ruta"}><i className={`fas fa-chevron-${isSidebarCollapsed ? 'right' : 'left'}`}></i></button>
+                    
+                    {/* BOTÓN FLOTANTE CON CLASES AUXILIARES PARA MÓVIL */}
+                    <div 
+                        className={`absolute left-0 top-1/2 -translate-y-1/2 z-[120] mobile-toggle-wrapper ${isSidebarCollapsed ? 'is-closed' : 'is-open'}`} 
+                        style={{left: isSidebarCollapsed ? '20px' : '325px', transition: 'left 0.3s'}}
+                    >
+                        <button 
+                            onClick={() => setIsSidebarCollapsed(!isSidebarCollapsed)} 
+                            className={`collapse-toggle ${isSidebarCollapsed ? 'attention' : ''}`}
+                            title={isSidebarCollapsed ? "Mostrar Ruta" : "Ocultar Ruta"}
+                        >
+                            <i className={`fas fa-chevron-${isSidebarCollapsed ? 'right' : 'left'}`}></i>
+                        </button>
                     </div>
+
                     <div className="path-workspace">
                         <div className="workspace-inner fade-in relative" key={activeStep.id}>
+                            
+                            {/* BOTÓN SIGUIENTE FLOTANTE (SIEMPRE VISIBLE - Z-INDEX AUMENTADO A 200 PARA ESTAR SOBRE MODALES) */}
                             {(nextStep || nextModule) && (
                                 <div className="absolute top-6 right-6 z-[200]">
-                                    <button onClick={() => { if (nextStep) handleStepSelect(nextStep.id); else if (nextModule) onSelectModule(nextModule); }} className="group flex items-center gap-2 px-4 py-2 bg-white/90 backdrop-blur-sm border border-indigo-100 rounded-full shadow-lg hover:shadow-xl hover:bg-white transition-all cursor-pointer hover:scale-105" title={nextStep ? "Siguiente Actividad" : "Ir al Siguiente Módulo"}>
-                                        <span className="text-xs font-bold text-indigo-600 uppercase tracking-wider group-hover:text-indigo-700">{nextStep ? "Siguiente" : "Siguiente Módulo"}</span>
-                                        <div className="w-6 h-6 rounded-full bg-indigo-50 flex items-center justify-center group-hover:bg-indigo-100 text-indigo-600 transition-colors"><i className={`fas ${nextStep ? 'fa-arrow-right' : 'fa-forward'} text-[10px]`}></i></div>
+                                    <button 
+                                        onClick={() => {
+                                            if (nextStep) handleStepSelect(nextStep.id);
+                                            else if (nextModule) onSelectModule(nextModule);
+                                        }}
+                                        className="group flex items-center gap-2 px-4 py-2 bg-white/90 backdrop-blur-sm border border-indigo-100 rounded-full shadow-lg hover:shadow-xl hover:bg-white transition-all cursor-pointer hover:scale-105"
+                                        title={nextStep ? "Siguiente Actividad" : "Ir al Siguiente Módulo"}
+                                    >
+                                        <span className="text-xs font-bold text-indigo-600 uppercase tracking-wider group-hover:text-indigo-700">
+                                            {nextStep ? "Siguiente" : "Siguiente Módulo"}
+                                        </span>
+                                        <div className="w-6 h-6 rounded-full bg-indigo-50 flex items-center justify-center group-hover:bg-indigo-100 text-indigo-600 transition-colors">
+                                            <i className={`fas ${nextStep ? 'fa-arrow-right' : 'fa-forward'} text-[10px]`}></i>
+                                        </div>
                                     </button>
                                 </div>
                             )}
-                            {!isTool && (<div className="max-w-4xl mx-auto w-full pt-10 px-10 pb-4 flex justify-between items-start fade-in"><div><h1 className="text-3xl font-display font-bold text-slate-800">{activeStep.title}</h1><div className="h-1 w-20 bg-primary mt-4 rounded-full"></div></div></div>)}
+
+                            {/* ENCABEZADO DE LECCIÓN (SOLO SI NO ES HERRAMIENTA) */}
+                            {!isTool && (
+                                <div className="max-w-4xl mx-auto w-full pt-10 px-10 pb-4 flex justify-between items-start fade-in">
+                                    <div>
+                                        <h1 className="text-3xl font-display font-bold text-slate-800">{activeStep.title}</h1>
+                                        <div className="h-1 w-20 bg-primary mt-4 rounded-full"></div>
+                                    </div>
+                                </div>
+                            )}
+
                             <div className={isTool ? "tool-content-wrapper" : "text-content-wrapper"}>
                                 {activeStep.type === 'content' && <div className="bg-white p-8 md:p-12 rounded-3xl shadow-sm border border-slate-100"><div className="prose prose-lg text-slate-600 max-w-none" dangerouslySetInnerHTML={{__html: activeStep.content}}></div>
+                                    
+                                    {/* MODIFICACIÓN: Lógica para abrir videos en modal */}
                                     {activeStep.resources && (
                                         <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
                                             {activeStep.resources.map((res, i) => (
-                                                <div key={i} onClick={() => { if (res.type === 'youtube') { setViewingResource(res); } else { window.open(res.url, '_blank'); } }} className="resource-card-compact cursor-pointer group hover:bg-slate-50">
-                                                    <div className="w-10 h-10 rounded-full bg-indigo-100 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors"><i className={`fas ${res.type === 'youtube' ? 'fa-play' : res.icon || 'fa-link'}`}></i></div>
-                                                    <div><p className="font-bold text-sm text-slate-700">{res.title}</p><p className="text-xs text-primary font-semibold">{res.type === 'youtube' ? 'Reproducir Video' : 'Abrir Recurso'}</p></div>
+                                                <div 
+                                                    key={i} 
+                                                    /* --- ESTO ES LO NUEVO: El detector de tipo --- */
+                                                    onClick={() => {
+                                                        if (res.type === 'youtube') {
+                                                            setViewingResource(res); // Si es video, abre modal
+                                                        } else {
+                                                            window.open(res.url, '_blank'); // Si es link, abre pestaña nueva
+                                                        }
+                                                    }}
+                                                    className="resource-card-compact cursor-pointer group hover:bg-slate-50"
+                                                >
+                                                    <div className="w-10 h-10 rounded-full bg-indigo-100 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+                                                        {/* --- ESTO ES LO NUEVO: El selector de icono --- */}
+                                                        <i className={`fas ${res.type === 'youtube' ? 'fa-play' : res.icon || 'fa-link'}`}></i>
+                                                    </div>
+                                                    <div>
+                                                        <p className="font-bold text-sm text-slate-700">{res.title}</p>
+                                                        {/* --- ESTO ES LO NUEVO: El texto dinámico --- */}
+                                                        <p className="text-xs text-primary font-semibold">
+                                                            {res.type === 'youtube' ? 'Reproducir Video' : 'Abrir Recurso'}
+                                                        </p>
+                                                    </div>
                                                 </div>
                                             ))}
                                         </div>
                                     )}
                                 </div>}
-                                {activeStep.type === 'tool-padlet' && <ActivityIntro title="Muro Colaborativo" text="¡Comparte con la clase! Agrega 2 o 3 etiquetas sobre mitos y leyendas de Norte de Santander que te gusten, añade un breve resumen y, si puedes, una foto."><iframe src="https://padlet.com/embed/kz78sfkwdm9abosj" className="w-full h-full border-none bg-slate-100"></iframe></ActivityIntro>}
-                                {activeStep.type === 'tool-ficha' && <ActivityIntro title="Estructura tu Historia" text="Primero, recuerda los cuentos, mitos y leyendas que investigaste. Elige el que más te guste y usa esta ficha para registrar el título, un resumen y los personajes principales."><div className="activity-cover-card" style={{backgroundImage: "url('https://github.com/libroalbum/crear-libro-album-digital/blob/main/ficha%20narrativa.jpg?raw=true')"}}><div className="activity-cover-overlay"><h2 className="text-3xl font-bold mb-4">Ficha Narrativa</h2><p className="mb-8 opacity-90">Estructura tu historia paso a paso antes de comenzar.</p><a href="https://www.canva.com/design/DAG4JQ_26mk/yYHgZbuApHUSdalSG2938g/view" target="_blank" className="btn-modern bg-gradient-activity text-lg shadow-2xl scale-110"><i className="fas fa-pen-nib mr-2"></i> RELLENAR EN CANVA</a></div></div></ActivityIntro>}
-                                {activeStep.type === 'tool-moodboard' && <ActivityIntro title="¡Bienvenido a tu Moodboard!" text={<>Este es tu lienzo infinito de inspiración. Aquí podrás reunir imágenes, textos y colores para dar vida a la atmósfera de tu historia.<br/><br/><strong>¡Tip Mágico!</strong> ✨ Copia imágenes de internet y pégalas (Ctrl+V) directamente.</>}><MoodboardComponent user={user} /></ActivityIntro>}
-                                {activeStep.type === 'tool-storyboard' && <ActivityIntro title="¡Hola, Aventurero!" text={<>Bienvenido a tu taller creativo. Aquí construirás el <strong>Storyboard</strong> para tu libro álbum digital.<br/><br/>Usa este espacio para describir <strong>cómo imaginas cada escena</strong> y escribe los <strong>diálogos</strong> de tus personajes.</>}><StoryboardComponent user={user} /></ActivityIntro>}
-                                {activeStep.type === 'tool-character-sheet' && <ActivityIntro title="Taller de Personajes" text="Aquí construirás a los protagonistas de tu historia. Define cómo se imaginan físicamente, cómo son emocionalmente y qué ropa llevan."><div className="activity-cover-card" style={{backgroundImage: "url('https://img.freepik.com/free-vector/character-sheet-concept-illustration_114360-12868.jpg?w=1380&t=st=1709224000~exp=1709224600~hmac=d2') /* Placeholder genérico o tu imagen */", backgroundColor: "#6366f1"}}><div className="absolute inset-0 bg-gradient-to-br from-purple-900/80 to-indigo-900/80"></div><div className="activity-cover-overlay relative z-10"><h2 className="text-3xl font-bold mb-4">Creación de Personajes</h2><p className="mb-8 opacity-90">Define la personalidad, apariencia y rasgos únicos.</p><a href="https://docs.google.com/forms/d/e/1FAIpQLSdeATljdt5PMVoLzJ1x6S7sItasYY9hW2aiClLJpE1Yr1OyQw/viewform" target="_blank" className="btn-modern bg-gradient-activity text-lg shadow-2xl"><i className="fas fa-user-astronaut mr-2"></i> ABRIR FICHA</a></div></div></ActivityIntro>}
-                                {activeStep.type === 'tool-structure' && <ActivityIntro title="Estructura de Cuento" text="Aquí aprenderás a estructurar tu cuento: Introducción, Nudo y Desenlace."><div className="activity-cover-card" style={{backgroundColor: "#10b981"}}><div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-20"></div><div className="activity-cover-overlay"><h3 className="text-3xl font-bold mb-4">Estructura del Cuento</h3><p className="mb-8 opacity-90">Define el inicio, nudo y desenlace de tu gran historia.</p><a href="https://docs.google.com/forms/d/e/1FAIpQLSclddiTEQJVg2wFUoLYeJFMlAiUz0AaAqPT5s2onaiwmk5U_A/viewform" target="_blank" className="btn-modern bg-gradient-activity text-lg shadow-2xl"><i className="fas fa-list-ol mr-2"></i> ABRIR FORMULARIO</a></div></div></ActivityIntro>}
+                                
+                                {activeStep.type === 'tool-padlet' && (
+                                    <ActivityIntro 
+                                        title="Muro Colaborativo" 
+                                        text="¡Comparte con la clase! Agrega 2 o 3 etiquetas sobre mitos y leyendas de Norte de Santander que te gusten, añade un breve resumen y, si puedes, una foto."
+                                    >
+                                        <iframe src="https://padlet.com/embed/kz78sfkwdm9abosj" className="w-full h-full border-none bg-slate-100"></iframe>
+                                    </ActivityIntro>
+                                )}
+                                
+                                {activeStep.type === 'tool-ficha' && (
+                                    <ActivityIntro 
+                                        title="Estructura tu Historia" 
+                                        text="Primero, recuerda los cuentos, mitos y leyendas que investigaste. Elige el que más te guste y usa esta ficha para registrar el título, un resumen y los personajes principales."
+                                    >
+                                        <div className="activity-cover-card" style={{backgroundImage: "url('https://github.com/libroalbum/crear-libro-album-digital/blob/main/ficha%20narrativa.jpg?raw=true')"}}>
+                                                <div className="activity-cover-overlay">
+                                                    <h2 className="text-3xl font-bold mb-4">Ficha Narrativa</h2>
+                                                    <p className="mb-8 opacity-90">Estructura tu historia paso a paso antes de comenzar.</p>
+                                                    <a href="https://www.canva.com/design/DAG4JQ_26mk/yYHgZbuApHUSdalSG2938g/view" target="_blank" className="btn-modern bg-gradient-activity text-lg shadow-2xl scale-110">
+                                                        <i className="fas fa-pen-nib mr-2"></i> RELLENAR EN CANVA
+                                                    </a>
+                                                </div>
+                                            </div>
+                                    </ActivityIntro>
+                                )}
+                                
+                                {activeStep.type === 'tool-moodboard' && (
+                                    <ActivityIntro 
+                                        title="¡Bienvenido a tu Moodboard!" 
+                                        text={<>Este es tu lienzo infinito de inspiración. Aquí podrás reunir imágenes, textos y colores para dar vida a la atmósfera de tu historia.<br/><br/><strong>¡Tip Mágico!</strong> ✨ Copia imágenes de internet y pégalas (Ctrl+V) directamente.</>}
+                                    >
+                                        <MoodboardComponent user={user} />
+                                    </ActivityIntro>
+                                )}
+
+                                {activeStep.type === 'tool-storyboard' && (
+                                    <ActivityIntro 
+                                        title="¡Hola, Aventurero!" 
+                                        text={<>Bienvenido a tu taller creativo. Aquí construirás el <strong>Storyboard</strong> para tu libro álbum digital.<br/><br/>Usa este espacio para describir <strong>cómo imaginas cada escena</strong> y escribe los <strong>diálogos</strong> de tus personajes.</>}
+                                    >
+                                        <StoryboardComponent user={user} />
+                                    </ActivityIntro>
+                                )}
+                                
+                                {activeStep.type === 'tool-character-sheet' && (
+                                    <ActivityIntro 
+                                        title="Taller de Personajes" 
+                                        text="Aquí construirás a los protagonistas de tu historia. Define cómo se imaginan físicamente, cómo son emocionalmente y qué ropa llevan."
+                                    >
+                                        <div className="activity-cover-card" style={{backgroundImage: "url('https://img.freepik.com/free-vector/character-sheet-concept-illustration_114360-12868.jpg?w=1380&t=st=1709224000~exp=1709224600~hmac=d2') /* Placeholder genérico o tu imagen */", backgroundColor: "#6366f1"}}>
+                                                <div className="absolute inset-0 bg-gradient-to-br from-purple-900/80 to-indigo-900/80"></div>
+                                                <div className="activity-cover-overlay relative z-10">
+                                                    <h2 className="text-3xl font-bold mb-4">Creación de Personajes</h2>
+                                                    <p className="mb-8 opacity-90">Define la personalidad, apariencia y rasgos únicos.</p>
+                                                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdeATljdt5PMVoLzJ1x6S7sItasYY9hW2aiClLJpE1Yr1OyQw/viewform" target="_blank" className="btn-modern bg-gradient-activity text-lg shadow-2xl">
+                                                        <i className="fas fa-user-astronaut mr-2"></i> ABRIR FICHA
+                                                    </a>
+                                                </div>
+                                            </div>
+                                    </ActivityIntro>
+                                )}
+                                
+                                {activeStep.type === 'tool-structure' && (
+                                    <ActivityIntro 
+                                        title="Estructura de Cuento" 
+                                        text="Aquí aprenderás a estructurar tu cuento: Introducción, Nudo y Desenlace."
+                                    >
+                                        <div className="activity-cover-card" style={{backgroundColor: "#10b981"}}>
+                                                <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-20"></div>
+                                                <div className="activity-cover-overlay">
+                                                    <h3 className="text-3xl font-bold mb-4">Estructura del Cuento</h3>
+                                                    <p className="mb-8 opacity-90">Define el inicio, nudo y desenlace de tu gran historia.</p>
+                                                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSclddiTEQJVg2wFUoLYeJFMlAiUz0AaAqPT5s2onaiwmk5U_A/viewform" target="_blank" className="btn-modern bg-gradient-activity text-lg shadow-2xl">
+                                                        <i className="fas fa-list-ol mr-2"></i> ABRIR FORMULARIO
+                                                    </a>
+                                                </div>
+                                            </div>
+                                    </ActivityIntro>
+                                )}
+                                
                                 {activeStep.type === 'tool-editor' && <div className="w-full h-full flex flex-col items-center justify-center bg-slate-900 text-white"><h2 className="text-4xl font-display font-bold mb-4">Editor de Libro Álbum</h2><button onClick={onBookEdit} className="btn-modern bg-gradient-success text-xl px-10 py-4 shadow-2xl"><i className="fas fa-magic mr-2"></i> ABRIR EDITOR</button></div>}
                                 {activeStep.type === 'tool-guide' && <iframe src="https://libroalbum.github.io/libro-lbum-pedag-gico/" className="w-full h-full border-none"></iframe>}
                                 {activeStep.type === 'tool-portfolio' && <PublicGallery uid={user.uid} isEmbedded={true} />}
-                                {activeStep.type === 'quiz' && <ActivityIntro title="¿Cuánto Aprendiste?" text="Es hora de poner a prueba tus conocimientos. Responderás preguntas sobre conceptos del Libro Álbum y los Mitos y Leyendas que hemos explorado."><div className="activity-cover-card" style={{backgroundColor: "#fbbf24"}}><div className="activity-cover-overlay border-yellow-300 bg-yellow-900/80"><h2 className="text-4xl font-bold mb-4 text-yellow-400">¡Hora del Quiz! 🧠</h2><p className="mb-8 text-white">Demuestra lo que has aprendido hasta ahora.</p><a href="https://create.kahoot.it/share/quiz-interactivo/f8f5983d-25e9-44e7-aa46-eab37837811f" target="_blank" className="btn-modern bg-yellow-500 text-white text-xl hover:bg-yellow-400 border-b-4 border-yellow-700 active:border-b-0">COMENZAR RETO</a></div></div></ActivityIntro>}
+                                
+                                {activeStep.type === 'quiz' && (
+                                    <ActivityIntro 
+                                        title="¿Cuánto Aprendiste?" 
+                                        text="Es hora de poner a prueba tus conocimientos. Responderás preguntas sobre conceptos del Libro Álbum y los Mitos y Leyendas que hemos explorado."
+                                    >
+                                        <div className="activity-cover-card" style={{backgroundColor: "#fbbf24"}}>
+                                                <div className="activity-cover-overlay border-yellow-300 bg-yellow-900/80">
+                                                    <h2 className="text-4xl font-bold mb-4 text-yellow-400">¡Hora del Quiz! 🧠</h2>
+                                                    <p className="mb-8 text-white">Demuestra lo que has aprendido hasta ahora.</p>
+                                                    <a href="https://create.kahoot.it/share/quiz-interactivo/f8f5983d-25e9-44e7-aa46-eab37837811f" target="_blank" className="btn-modern bg-yellow-500 text-white text-xl hover:bg-yellow-400 border-b-4 border-yellow-700 active:border-b-0">
+                                                        COMENZAR RETO
+                                                    </a>
+                                                </div>
+                                            </div>
+                                    </ActivityIntro>
+                                )}
                             </div>
                         </div>
                     </div>
-                    {viewingResource && <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-slate-900/90 backdrop-blur-sm p-4 animate-fade-in" onClick={() => setViewingResource(null)}><div className="bg-white rounded-2xl w-full max-w-3xl shadow-2xl relative overflow-hidden animation-pop-in" onClick={e => e.stopPropagation()}><div className="p-4 border-b flex justify-between items-center bg-gray-50"><h3 className="font-bold text-slate-700 flex items-center gap-2"><i className="fab fa-youtube text-red-500"></i> {viewingResource.title}</h3><button onClick={() => setViewingResource(null)} className="w-8 h-8 rounded-full hover:bg-slate-200 flex items-center justify-center text-slate-500 transition"><i className="fas fa-times"></i></button></div><div className="aspect-video w-full bg-black"><iframe src={viewingResource.url} className="w-full h-full" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe></div></div></div>}
+
+                    {/* MODAL DE REPRODUCCIÓN DE VIDEO (AÑADIDO AL FINAL DEL LAYOUT) */}
+                    {viewingResource && (
+                        <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-slate-900/90 backdrop-blur-sm p-4 animate-fade-in" onClick={() => setViewingResource(null)}>
+                            <div className="bg-white rounded-2xl w-full max-w-3xl shadow-2xl relative overflow-hidden animation-pop-in" onClick={e => e.stopPropagation()}>
+                                {/* Cabecera del Modal */}
+                                <div className="p-4 border-b flex justify-between items-center bg-gray-50">
+                                    <h3 className="font-bold text-slate-700 flex items-center gap-2">
+                                        <i className="fab fa-youtube text-red-500"></i> {viewingResource.title}
+                                    </h3>
+                                    <button 
+                                        onClick={() => setViewingResource(null)} 
+                                        className="w-8 h-8 rounded-full hover:bg-slate-200 flex items-center justify-center text-slate-500 transition"
+                                    >
+                                        <i className="fas fa-times"></i>
+                                    </button>
+                                </div>
+                                {/* Contenedor del Video */}
+                                <div className="aspect-video w-full bg-black">
+                                    <iframe 
+                                        src={viewingResource.url} 
+                                        className="w-full h-full" 
+                                        frameBorder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                        allowFullScreen
+                                    ></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    )}
+
                 </div>
             );
         };
@@ -755,10 +1109,7 @@
             const changePage = (newIdx) => { if(audioRef.current) { audioRef.current.currentTime=0; audioRef.current.play().catch(()=>{}); } if(isEditor) setActiveIdx(newIdx); else setLocalIdx(newIdx); }; useEffect(() => { const handleKeyDown = (e) => { if (e.key === "ArrowRight" && currentIdx < pages.length-1) changePage(currentIdx+1); if (e.key === "ArrowLeft" && currentIdx >= 0) changePage(currentIdx-1); }; window.addEventListener('keydown', handleKeyDown); return () => window.removeEventListener('keydown', handleKeyDown); }, [currentIdx, pages]); 
             const renderEditOverlay = (pageIdx, side, currentBg) => { if (!isEditor || (pageIdx===1 && side==='back') || pageIdx===2) return null; return (<div className="edit-overlay"><label className="btn-modern bg-gradient-accent" style={{fontSize:'0.9rem', padding:'8px'}}><i className="fas fa-camera mr-2"></i> {currentBg ? 'Cambiar' : 'Subir'}<input type="file" accept="image/*" className="hidden" onChange={(e) => { const file = e.target.files[0]; if(file) processImage(file, (base64) => onUpdatePage(pageIdx, side, 'bg', base64)); }} /></label><input className="input-field-clean" placeholder="O pega enlace..." value={currentBg && currentBg.startsWith('http') ? currentBg : ''} onClick={(e) => e.stopPropagation()} onChange={(e) => onUpdatePage(pageIdx, side, 'bg', e.target.value)} style={{fontSize:'0.8rem', marginTop:'10px', padding:'8px'}} /></div>); };
             return (<div style={{width:'100%', height:'100%', display:'flex', justifyContent:'center', alignItems:'center', position:'relative'}}><audio ref={audioRef} src="https://raw.githubusercontent.com/libroalbum/libro-lbum-pedag-gico/main/images/sonido%20deslizar.mp3"></audio><div id="stage"><div className={`book ${isOpen ? 'opened' : ''} ${isClosedBack ? 'closed-back' : ''}`}>{pages.map((p, i) => { const zIndex = currentIdx >= i ? i + 1 : pages.length - i; return (<div key={p.id} className={`paper ${i <= currentIdx ? 'flipped' : ''}`} style={{zIndex}}><div className={`front ${p.front.type}`} style={p.front.bg ? {backgroundImage:`url(${p.front.bg})`}:{}}>{renderEditOverlay(i, 'front', p.front.bg)}{p.front.type==='text-page' && (<div className="w-full h-full p-8 flex flex-col items-center justify-center relative z-10"><input disabled={!isEditor} value={p.front.title} onChange={(e)=>onUpdatePage(i, 'front', 'title', e.target.value)} className="inline-input-title" /><textarea disabled={!isEditor} value={p.front.text} onChange={(e)=>onUpdatePage(i, 'front', 'text', e.target.value)} className="inline-input-text" rows="6" /></div>)}{i>0 && i<pages.length-1 && <span className="page-number">{i*2}</span>}</div><div className={`back ${p.back.type}`} style={p.back.bg ? {backgroundImage:`url(${p.back.bg})`}:{}}>{renderEditOverlay(i, 'back', p.back.bg)}{p.back.type==='text-page' && (<div className="w-full h-full p-8 flex flex-col items-center justify-center relative z-10"><input disabled={!isEditor} value={p.back.title} onChange={(e)=>onUpdatePage(i, 'back', 'title', e.target.value)} className="inline-input-title" /><textarea disabled={!isEditor} value={p.back.text} onChange={(e)=>onUpdatePage(i, 'back', 'text', e.target.value)} className="inline-input-text" rows="6" /></div>)}{i>0 && i<pages.length-1 && <span className="page-number">{i*2+1}</span>}</div></div>)})}</div></div>{currentIdx >= 0 && <button className="nav-btn prev-btn" onClick={() => changePage(currentIdx - 1)}><i className="fas fa-arrow-left"></i></button>}{currentIdx < pages.length - 1 && <button className="nav-btn next-btn" onClick={() => changePage(currentIdx + 1)}><i className="fas fa-arrow-right"></i></button>}</div>);
-        }
-
-        // --- NUEVA FUNCIÓN: CARGAR PERFIL DE USUARIO ---
-        // Necesaria para obtener el nombre del estudiante al guardar
+        } // --- NUEVA FUNCIÓN: CARGAR PERFIL DE USUARIO (PARA SABER EL NOMBRE DEL AUTOR) ---
         const fetchUserProfile = async (uid) => {
             try {
                 const snap = await getDoc(doc(db, 'artifacts', 'libroalbum-app', 'users', uid, 'profile', 'user_info'));
@@ -772,13 +1123,13 @@
             const [book, setBook] = useState(null);
             const [activeIdx, setActiveIdx] = useState(-1);
             const [notification, setNotification] = useState(null);
-            const [userProfile, setUserProfile] = useState({ name: 'Estudiante' }); // Para guardar autor
+            const [userProfile, setUserProfile] = useState({ name: 'Estudiante' }); // Estado para el autor
 
             useEffect(() => { 
                 const init = async () => {
                     if(!user || !db) return;
                     
-                    // Cargar perfil para obtener nombre
+                    // 1. Cargar perfil para obtener nombre del autor
                     const profile = await fetchUserProfile(user.uid);
                     setUserProfile(profile);
 
@@ -798,23 +1149,23 @@
 
             const save = async () => { 
                 try { 
-                    // 1. Guardar en privado
+                    // 1. Guardar en privado (Como estaba antes)
                     await updateDoc(doc(db, 'artifacts', 'libroalbum-app', 'users', user.uid, 'books', book.id), { pages: book.pages, title: book.title }); 
                     
-                    // 2. Guardar en Portafolio Privado
+                    // 2. Guardar en Portafolio Privado (Como estaba antes)
                     await setDoc(doc(db, 'artifacts', 'libroalbum-app', 'portfolios', user.uid), { featuredBookId: book.id, publishedBook: { title: book.title, pages: book.pages } }, { merge: true }); 
                     
-                    // 3. --- NUEVO: PUBLICAR EN GALERÍA PÚBLICA ---
-                    // Guardamos una copia ligera en la colección pública para que salga en el inicio
+                    // 3. --- NUEVO: PUBLICAR EN GALERÍA PÚBLICA (ESTANTERÍA) ---
+                    // Esto crea una copia pública para que aparezca en el inicio
                     await setDoc(doc(db, 'artifacts', 'libroalbum-app', 'public', 'data', 'gallery', user.uid), {
                         title: book.title || "Libro Sin Título",
                         author: userProfile.name || "Estudiante Anónimo",
-                        cover: book.pages[0].front.bg || "", // La imagen de portada
-                        pages: book.pages, // El libro completo para poder leerlo
+                        cover: book.pages[0].front.bg || "", // Usamos la portada como imagen
+                        pages: book.pages, // Guardamos el libro para leerlo
                         updatedAt: new Date().toISOString()
                     });
 
-                    setNotification({ message: "¡Tu libro se ha guardado y publicado en la Galería!" });
+                    setNotification({ message: "¡Tu libro se ha guardado y publicado en la Biblioteca Pública!" });
                 } catch (e) { 
                     setNotification({ message: "Error: " + e.message, type: 'error' });
                 } 
@@ -1110,264 +1461,6 @@
                         <button onClick={()=>window.location.href=window.location.pathname} className="btn-modern bg-gradient-primary text-xs px-4">ACCEDER</button>
                     </div>
                     <div className="flex-1 relative overflow-hidden">{content}</div>
-                </div>
-            );
-        }
-
-        // --- DASHBOARD ---
-        const Dashboard = ({ user, setView, onSelectModule }) => {
-            const [userProfile, setUserProfile] = useState({ name: user.email ? user.email.split('@')[0] : 'Creador' });
-            
-            useEffect(() => { 
-                if(!user) return; 
-                const load = async () => { 
-                    const snap = await getDoc(doc(db, 'artifacts', 'libroalbum-app', 'users', user.uid, 'profile', 'user_info')); 
-                    if(snap.exists()) setUserProfile(snap.data()); 
-                }; 
-                load(); 
-            }, [user]);
-
-            return (
-                <div className="flex-1 overflow-y-auto bg-[#E6ECF2] p-6 md:p-10">
-                    <div className="max-w-7xl mx-auto">
-                        
-                        {/* --- NUEVA TARJETA DE BIENVENIDA (AJUSTE SOLICITADO) --- */}
-                        <div className="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 mb-10 fade-in flex flex-col md:flex-row items-center gap-8">
-                            {/* Lado Izquierdo: Texto y Botón */}
-                            <div className="flex-1">
-                                <h1 className="text-3xl md:text-4xl font-display font-bold text-slate-800 mb-4">
-                                    Bienvenido al Estudio, {userProfile.name}
-                                </h1>
-                                <p className="text-slate-600 mb-6 text-lg leading-relaxed">
-                                    Este es tu espacio creativo profesional. Aquí tienes todas las herramientas para 
-                                    construir, diseñar y publicar tu propio Libro Álbum Digital.
-                                </p>
-                                
-                                <p className="text-slate-500 text-sm mb-4">
-                                    Empieza revisando el video introductorio o salta directo a una misión.
-                                </p>
-                                
-                                <button 
-                                    onClick={() => setView('editor')} 
-                                    className="btn-modern bg-primary py-3 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all text-white font-bold text-lg flex items-center gap-2"
-                                >
-                                    <i className="fas fa-rocket"></i> Continuar mi Libro
-                                </button>
-                            </div>
-
-                            {/* Lado Derecho: Video */}
-                            <div className="w-full md:w-5/12">
-                                <div className="aspect-video w-full rounded-2xl overflow-hidden shadow-lg bg-black border-4 border-slate-900 relative">
-                                     <iframe 
-                                        className="absolute inset-0 w-full h-full"
-                                        src="https://www.youtube.com/embed/Hz2O4ftt0E8" 
-                                        title="Video Introductorio" 
-                                        frameBorder="0" 
-                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                        allowFullScreen
-                                    ></iframe>
-                                </div>
-                            </div>
-                        </div>
-                        {/* ------------------------------------------------------- */}
-
-                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12 fade-in">
-                            {MODULES_DATA.map((mod, i) => (
-                                <div key={mod.id} onClick={() => onSelectModule(mod)} 
-                                     className="group bg-white rounded-3xl p-6 shadow-sm border border-slate-100 cursor-pointer hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col h-full relative overflow-hidden">
-                                    <div className={`absolute top-0 right-0 w-32 h-32 bg-gradient-to-br ${mod.color} opacity-5 rounded-bl-full group-hover:scale-110 transition`}></div>
-                                    <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${mod.color} flex items-center justify-center text-white text-xl mb-6 shadow-md`}>
-                                        <i className={`fas ${mod.icon}`}></i>
-                                    </div>
-                                    
-                                    {/* AJUSTE: INVERSIÓN DE TÍTULOS */}
-                                    {/* El subtítulo descriptivo ahora es el texto pequeño superior */}
-                                    <h4 className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-1">{mod.subtitle}</h4>
-                                    
-                                    {/* El nombre del Módulo ahora es el título grande y resaltado */}
-                                    <h3 className="text-xl font-bold text-slate-800 mb-3 leading-tight group-hover:text-indigo-600 transition">Módulo 0{mod.id}</h3>
-                                    
-                                    <p className="text-slate-500 text-sm mb-6 flex-1 line-clamp-3">{mod.description}</p>
-                                    <div className="mt-auto flex items-center text-sm font-bold text-slate-700 group-hover:text-indigo-600">
-                                        Entrar <i className="fas fa-arrow-right ml-2 transition-transform group-hover:translate-x-1"></i>
-                                    </div>
-                                </div>
-                            ))}
-                        </div>
-                    </div>
-                </div>
-            );
-        };
-
-        // --- APP SHELL ---
-        function App() {
-            const [user, setUser] = useState(null); 
-            const [view, setView] = useState('loading'); 
-            const [selectedModule, setSelectedModule] = useState(null);
-            
-            // AGREGADO: Estado global para el perfil del encabezado
-            const [headerProfile, setHeaderProfile] = useState({ name: 'Creador', photo: null });
-            
-            // Estados para Vistas Públicas
-            const [portfolioUid, setPortfolioUid] = useState(null);
-            const [publicActivity, setPublicActivity] = useState(null);
-
-            // EFECTO PARA PERSISTENCIA DE ESTADO
-            useEffect(() => {
-                if (view !== 'loading' && view !== 'login' && view !== 'public-view' && view !== 'public-activity') {
-                    localStorage.setItem('app_view', view);
-                }
-                if (selectedModule) {
-                    localStorage.setItem('app_module', JSON.stringify(selectedModule));
-                } else if (view === 'dashboard') {
-                    localStorage.removeItem('app_module');
-                }
-            }, [view, selectedModule]);
-
-            useEffect(() => {
-                const params = new URLSearchParams(window.location.search);
-                const pUid = params.get('portfolio');
-                const activityParam = params.get('activity');
-
-                if (pUid) {
-                    setPortfolioUid(pUid);
-                    setView('public-view');
-                } else if (activityParam) {
-                    setPublicActivity(activityParam);
-                    setView('public-activity');
-                } else {
-                    onAuthStateChanged(auth, async (u) => { 
-                        setUser(u); 
-                        if (u) {
-                            // CARGAR PERFIL PARA EL ENCABEZADO PRINCIPAL
-                            try {
-                                const docSnap = await getDoc(doc(db, 'artifacts', 'libroalbum-app', 'users', u.uid, 'profile', 'user_info'));
-                                if (docSnap.exists()) {
-                                    setHeaderProfile(docSnap.data());
-                                } else {
-                                    setHeaderProfile({ 
-                                        name: u.displayName || (u.email ? u.email.split('@')[0] : 'Creador'),
-                                        photo: u.photoURL 
-                                    });
-                                }
-                            } catch (e) { console.error("Error perfil header", e); }
-                            
-                            // RESTAURAR ESTADO PREVIO (PERSISTENCIA)
-                            const savedView = localStorage.getItem('app_view');
-                            const savedModule = localStorage.getItem('app_module');
-                            
-                            if (savedView === 'editor') {
-                                setView('editor');
-                            } else if (savedModule && savedModule !== 'null' && savedModule !== 'undefined') {
-                                try {
-                                    setSelectedModule(JSON.parse(savedModule));
-                                    setView('dashboard'); // Aunque view sea dashboard, selectedModule renderiza ModuleDetailView
-                                } catch (e) {
-                                    setView('dashboard');
-                                }
-                            } else {
-                                setView('dashboard'); 
-                            }
-
-                        } else {
-                            setView('login');
-                        }
-                    });
-                }
-            }, []);
-            
-            const handleSidebarShortcut = (moduleId, activityStepId) => {
-                const targetModule = MODULES_DATA.find(m => m.id === moduleId);
-                if (targetModule) {
-                    setSelectedModule({ ...targetModule, initialStepId: activityStepId });
-                }
-            };
-
-            // RENDERIZADO DE VISTAS
-            if (view === 'public-view') return <PublicGallery uid={portfolioUid} />;
-            if (view === 'public-activity') return <PublicActivityViewer activity={publicActivity} />;
-            if (view === 'login') return <LoginScreen onLogin={() => {}} />;
-            if (view === 'loading') return <div className="h-screen w-full flex items-center justify-center bg-slate-50 font-bold text-indigo-500">Cargando Studio...</div>;
-            if (view === 'editor') return <Editor user={user} setView={setView} />;
-
-            return (
-                <div className="app-shell">
-                    <aside className="main-sidebar">
-                        <div className="sidebar-brand">
-                            <i className="fas fa-layer-group"></i> CREATOR STUDIO
-                        </div>
-                        
-                        <div className="nav-group-label">MI ESTUDIO</div>
-                        <div className={`nav-item ${!selectedModule && view === 'dashboard' ? 'active' : ''}`} onClick={() => { setSelectedModule(null); setView('dashboard'); }}>
-                            <div className="nav-icon-box icon-indigo"><i className="fas fa-home"></i></div>
-                            <span>Inicio</span>
-                        </div>
-                        <div className="nav-item" onClick={() => setView('editor')}>
-                            <div className="nav-icon-box icon-pink"><i className="fas fa-book-open"></i></div>
-                            <span>Editar Libro</span>
-                        </div>
-                        <div className="nav-item" onClick={() => handleSidebarShortcut(4, 404)}>
-                            <div className="nav-icon-box icon-cyan"><i className="fas fa-briefcase"></i></div>
-                            <span>Portafolio</span>
-                        </div>
-                        <div className="nav-item" onClick={() => handleSidebarShortcut(4, 402)}>
-                            <div className="nav-icon-box icon-emerald"><i className="fas fa-book"></i></div>
-                            <span>Libro Guía</span>
-                        </div>
-
-                        <div className="nav-group-label">ACCESOS RÁPIDOS</div>
-                        <div className="nav-item" onClick={() => handleSidebarShortcut(1, 104)}>
-                            <div className="nav-icon-box icon-amber"><i className="fas fa-comments"></i></div>
-                            <span>1. Muro Social</span>
-                        </div>
-                        <div className="nav-item" onClick={() => handleSidebarShortcut(1, 105)}>
-                            <div className="nav-icon-box icon-rose"><i className="fas fa-feather-alt"></i></div>
-                            <span>2. Ficha Narrativa</span>
-                        </div>
-                        <div className="nav-item" onClick={() => handleSidebarShortcut(1, 106)}>
-                            <div className="nav-icon-box icon-violet"><i className="fas fa-puzzle-piece"></i></div>
-                            <span>3. Quiz Time</span>
-                        </div>
-                        <div className="nav-item" onClick={() => handleSidebarShortcut(2, 206)}>
-                            <div className="nav-icon-box icon-emerald"><i className="fas fa-list-ol"></i></div>
-                            <span>4. Estructura</span>
-                        </div>
-                        <div className="nav-item" onClick={() => handleSidebarShortcut(2, 205)}>
-                            <div className="nav-icon-box icon-amber"><i className="fas fa-layer-group"></i></div>
-                            <span>5. Storyboard</span>
-                        </div>
-                        <div className="nav-item" onClick={() => handleSidebarShortcut(2, 207)}>
-                            <div className="nav-icon-box icon-pink"><i className="fas fa-palette"></i></div>
-                            <span>6. Moodboard</span>
-                        </div>
-                        <div className="nav-item" onClick={() => handleSidebarShortcut(3, 307)}>
-                            <div className="nav-icon-box icon-cyan"><i className="fas fa-user-tag"></i></div>
-                            <span>7. Personajes</span>
-                        </div>
-                    </aside>
-                    <main className="main-stage">
-                        <header className="top-header">
-                            <h2 className="text-lg font-bold text-slate-700">{selectedModule ? `Ruta de Aprendizaje / ${selectedModule.subtitle}` : 'Panel Principal'}</h2>
-                            
-                            <div className="flex items-center gap-4">
-                                <div className="flex items-center gap-3">
-                                    <div className="text-right hidden md:block">
-                                        <p className="text-sm font-bold text-slate-700 truncate max-w-[150px]">{headerProfile.name}</p>
-                                        <p className="text-xs text-slate-400 uppercase">Estudiante</p>
-                                    </div>
-                                    <div className="w-10 h-10 rounded-full bg-gradient-primary flex items-center justify-center text-white font-bold shadow-md cursor-pointer hover:scale-105 transition overflow-hidden">
-                                        {headerProfile.photo ? <img src={headerProfile.photo} className="w-full h-full object-cover" /> : (headerProfile.name[0] || 'U').toUpperCase()}
-                                    </div>
-                                </div>
-                                <div className="h-8 w-px bg-slate-300 mx-2"></div>
-                                <button onClick={()=>{ localStorage.removeItem('app_view'); localStorage.removeItem('app_module'); signOut(auth); }} className="w-9 h-9 rounded-full bg-rose-50 text-rose-500 flex items-center justify-center hover:bg-rose-500 hover:text-white transition shadow-sm" title="Cerrar Sesión">
-                                    <i className="fas fa-power-off"></i>
-                                </button>
-                            </div>
-
-                        </header>
-                        {selectedModule ? (<ModuleDetailView key={selectedModule.id} module={selectedModule} onBack={() => { setSelectedModule(null); setView('dashboard'); }} user={user} onBookEdit={() => setView('editor')} onSelectModule={setSelectedModule}/>) : (<Dashboard user={user} setView={setView} onSelectModule={setSelectedModule} />)}
-                    </main>
                 </div>
             );
         }
